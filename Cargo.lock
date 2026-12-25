@@ -154,7 +154,7 @@ checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 [[package]]
 name = "vyges-events"
 version = "0.1.57"
-source = "git+https://github.com/vyges-tools/events?branch=main#6a821f04a32071c278d50a6b4b81e76e49a1fd5e"
+source = "git+https://github.com/vyges-tools/events?branch=main#1449cfbf9ad31f09063b72548c2704c1293fcdb4"
 dependencies = [
  "libc",
  "serde",
@@ -173,7 +173,7 @@ dependencies = [
 [[package]]
 name = "vyges-loom"
 version = "0.1.57"
-source = "git+https://github.com/vyges-tools/loom?branch=main#0106a0cbbaaed5dab5f2627483cc966ddd6c0266"
+source = "git+https://github.com/vyges-tools/loom?branch=main#0118a4c65b6e912aaad0cc8e084ff56fc9ffbbb6"
 dependencies = [
  "miniz_oxide",
  "regex",
@@ -182,7 +182,7 @@ dependencies = [
 [[package]]
 name = "vyges-sta-si"
 version = "0.1.57"
-source = "git+https://github.com/vyges-tools/sta-si?branch=main#2baa6867b57a08924439670df611b15e4a70a59c"
+source = "git+https://github.com/vyges-tools/sta-si?branch=main#73d4be23a050e8d9c7159b7bb7cb8a4fc83f4e3b"
 dependencies = [
  "vyges-events",
  "vyges-loom",
